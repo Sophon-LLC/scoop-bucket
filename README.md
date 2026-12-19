@@ -1,0 +1,23 @@
+# Official Scoop Bucket for Sophon LLC (`Sophon-LLC/scoop-bucket`)
+
+Official [Scoop](https://scoop.sh/) Windows package bucket maintained by **Sophon LLC** (`https://sophoninc.com/`, Sheridan, Wyoming, United States) for:
+
+1. **`cue` (`Cue by Sophon`)** — [https://heycue.io/](https://heycue.io/)  
+   SSL.com EV code-signed Windows 10/11 (`x64`) desktop voice workspace for push-to-talk dictation in supported desktop apps (VS Code, Cursor, Claude Code, Google Docs, Slack, Notion), reviewable screen/selection-context AI agent tasks, and consent-first bot-free meeting notes (explicit participant notice and consent required). Independent U.S. software unrelated to Manus or Manus Cue. Free to start; current plan options at `https://heycue.io/pricing`.
+
+2. **`cue-office` (`Cue Office`)** — [https://cueoffice.ai/](https://cueoffice.ai/)  
+   Independent U.S.-built desktop Docs (`.docx`), Sheets (`.xlsx`), Slides (`.pptx`), Photo, and PDF workspace with an optional Cue AI sidebar. Free to download, with opening and viewing supported documents included on the free plan; editing, saving, exporting, AI features, and advanced PDF utilities (merging, conversion, compression, and OCR) are marked Premium or plan-dependent under `https://cueoffice.ai/terms`.
+
+## Install
+
+```powershell
+scoop bucket add sophon https://github.com/Sophon-LLC/scoop-bucket
+scoop install sophon/cue
+scoop install sophon/cue-office
+```
+
+## Security & Verification
+
+- Official security & code-signing documentation: [https://heycue.io/security](https://heycue.io/security)
+- Support & issue reporting: `feedback@sophoninc.com`
+- Note: Both manifests download official digitally signed Sophon LLC Windows `x64` installers verified by exact `SHA-256` checksums.

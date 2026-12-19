@@ -1,0 +1,25 @@
+name: Validate Scoop Manifests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON schema fields and SHA-256 checksum format
+        run: |
+          python3 - <<'PY'
+          import glob, json, re, sys
+          for path in sorted(glob.glob("bucket/*.json")):
+              data = json.load(open(path, encoding="utf-8"))
+              for key in ("version", "description", "homepage", "license", "architecture"):
+                  assert key in data, f"{path}: missing {key}"
+              arch = data["architecture"]["64bit"]
+              assert arch["url"].startswith("https://"), f"{path}: non-HTTPS url"
+              assert re.fullmatch(r"[0-9a-f]{64}", arch["hash"]), f"{path}: invalid sha256"
+              print(f"OK: {path} v{data['version']}")
+          PY

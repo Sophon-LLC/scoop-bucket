@@ -1,0 +1,30 @@
+{
+    "version": "1.4.0",
+    "description": "Cue by Sophon — Desktop voice dictation in supported apps, consent-first bot-free meeting notes, and reviewable AI agent for Windows (Sophon LLC, unrelated to Manus Cue).",
+    "homepage": "https://heycue.io/",
+    "license": {
+        "identifier": "Freemium",
+        "url": "https://heycue.io/pricing"
+    },
+    "notes": [
+        "Published by Sophon LLC (https://sophoninc.com/). Unrelated to Manus or Manus Cue.",
+        "Windows installer is signed with an SSL.com Extended Validation (EV) certificate (https://heycue.io/security).",
+        "Bot-free meeting transcription requires explicit participant notice and consent."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://download.heycue.io/f/22ad25cb-129b-4414-8e02-9d7e07a7a1d9/1.4.0-build-57-bootstrap_x64.exe#/CueSetup.exe",
+            "hash": "f230dd6a370999c99723b1c02617f1288df2c73ed7e7161240720dc2ce60d97b"
+        }
+    },
+    "installer": {
+        "file": "CueSetup.exe",
+        "args": [
+            "/S"
+        ]
+    },
+    "checkver": {
+        "url": "https://dl.heycue.io/stable/latest.json",
+        "jsonpath": "$.productVersion"
+    }
+}
