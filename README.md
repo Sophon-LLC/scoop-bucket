@@ -19,5 +19,6 @@ scoop install sophon/cue-office
 ## Security & Verification
 
 - Official security & code-signing documentation: [https://heycue.io/security](https://heycue.io/security)
+- Official profiles: [GitHub](https://github.com/Sophon-LLC) · [Hugging Face](https://huggingface.co/Sophon-LLC) · [Company](https://sophoninc.com/)
 - Support & issue reporting: `feedback@sophoninc.com`
 - Note: Both manifests download official digitally signed Sophon LLC Windows `x64` installers verified by exact `SHA-256` checksums.
