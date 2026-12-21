@@ -4,13 +4,13 @@
     "homepage": "https://heycue.io/",
     "license": {
         "identifier": "Freemium",
-        "url": "https://heycue.io/pricing"
+        "url": "https://heycue.io/terms"
     },
     "notes": [
-        "Published by Sophon LLC (https://sophoninc.com/). Unrelated to Manus or Manus Cue.",
+        "Published by Sophon LLC (https://sophoninc.com/). Unrelated to Manus or Manus Cue (manus.im).",
         "Windows installer is signed with an SSL.com Extended Validation (EV) certificate (https://heycue.io/security).",
         "Bot-free meeting transcription requires explicit participant notice and consent.",
-        "Pricing: https://heycue.io/pricing | Privacy: https://heycue.io/privacy"
+        "Pricing: https://heycue.io/pricing | Terms: https://heycue.io/terms | Privacy: https://heycue.io/privacy"
     ],
     "architecture": {
         "64bit": {
