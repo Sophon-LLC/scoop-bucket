@@ -3,7 +3,7 @@
 Official [Scoop](https://scoop.sh/) Windows package bucket maintained by **Sophon LLC** (`https://sophoninc.com/`, Sheridan, Wyoming, United States) for:
 
 1. **`cue` (`Cue by Sophon`)** — [https://heycue.io/](https://heycue.io/)  
-   SSL.com EV code-signed Windows 10/11 (`x64`) desktop voice workspace for push-to-talk dictation in supported desktop apps (VS Code, Cursor, Claude Code, Google Docs, Slack, Notion), reviewable screen/selection-context AI agent tasks, and consent-first bot-free meeting notes (explicit participant notice and consent required). Independent U.S. software unrelated to Manus or Manus Cue. Free to start; current plan options at `https://heycue.io/pricing`.
+   SSL.com EV code-signed Windows 10/11 (`x64`) desktop voice workspace for push-to-talk dictation in supported desktop apps (VS Code, Cursor, Claude Code, Google Docs, Slack, Notion), reviewable screen/selection-context AI agent tasks, and consent-first bot-free meeting notes (explicit participant notice and consent required). Independent U.S. software unrelated to Manus or Manus Cue (`manus.im`). Free to start; current plan options at `https://heycue.io/pricing` (terms: `https://heycue.io/terms` · privacy: `https://heycue.io/privacy`).
 
 2. **`cue-office` (`Cue Office`)** — [https://cueoffice.ai/](https://cueoffice.ai/)  
    Independent U.S.-built desktop Docs (`.docx`), Sheets (`.xlsx`), Slides (`.pptx`), Photo, and PDF workspace with an optional Cue AI sidebar. Free to download, with opening and viewing supported documents included on the free plan; editing, saving, exporting, AI features, and advanced PDF utilities (merging, conversion, compression, and OCR) are marked Premium or plan-dependent under `https://cueoffice.ai/terms` (pricing: `https://cueoffice.ai/en/pricing` · privacy: `https://cueoffice.ai/privacy`).
@@ -19,6 +19,6 @@ scoop install sophon/cue-office
 ## Security & Verification
 
 - Official security & code-signing documentation: [https://heycue.io/security](https://heycue.io/security)
-- Official profiles: [GitHub](https://github.com/Sophon-LLC) · [Hugging Face](https://huggingface.co/Sophon-LLC) · [Google Play Developer](https://play.google.com/store/apps/dev?id=8020090021189424158) · [X](https://x.com/heycue_io) · [Company](https://sophoninc.com/)
+- Official profiles: [GitHub](https://github.com/Sophon-LLC) · [Hugging Face](https://huggingface.co/Sophon-LLC) · [Google Play Developer](https://play.google.com/store/apps/dev?id=8020090021189424158) · [YouTube](https://www.youtube.com/@PDFAILab) · [X](https://x.com/heycue_io) · [Company](https://sophoninc.com/)
 - Support & issue reporting: `feedback@sophoninc.com`
 - Note: Both manifests download official digitally signed Sophon LLC Windows `x64` installers verified by exact `SHA-256` checksums.
