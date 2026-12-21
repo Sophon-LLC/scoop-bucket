@@ -5,17 +5,22 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   validate:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - name: Validate JSON schema fields and SHA-256 checksum format
         run: |
           python3 - <<'PY'
-          import glob, json, re, sys
+          import glob, json, re
           for path in sorted(glob.glob("bucket/*.json")):
-              data = json.load(open(path, encoding="utf-8"))
+              with open(path, encoding="utf-8") as f:
+                  data = json.load(f)
               for key in ("version", "description", "homepage", "license", "architecture"):
                   assert key in data, f"{path}: missing {key}"
               arch = data["architecture"]["64bit"]
