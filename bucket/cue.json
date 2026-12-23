@@ -8,7 +8,7 @@
     },
     "notes": [
         "Published by Sophon LLC (https://sophoninc.com/). Unrelated to Manus or Manus Cue (manus.im).",
-        "Windows installer is signed with an SSL.com Extended Validation (EV) certificate (https://heycue.io/security).",
+        "Windows installer is Authenticode code-signed by Sophon LLC (https://heycue.io/security).",
         "Bot-free meeting transcription requires explicit participant notice and consent.",
         "Pricing: https://heycue.io/pricing | Terms: https://heycue.io/terms | Privacy: https://heycue.io/privacy"
     ],
