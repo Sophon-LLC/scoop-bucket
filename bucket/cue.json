@@ -14,7 +14,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://download.heycue.io/win/x64/bootstrap#/CueSetup.exe",
+            "url": "https://download.heycue.io/f/bb0a05b7-2b8b-4166-a9a9-f3e5bd4d9e0a/Cue-Bootstrap-1.5.0-build.104-ev-x64.exe#/CueSetup.exe",
             "hash": "8d16592a260bb4361d1d7cc99bbc4b30c7866b5b64d74e0b77fa682f98228ede"
         }
     },
