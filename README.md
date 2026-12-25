@@ -16,6 +16,13 @@ scoop install sophon/cue
 scoop install sophon/cue-office
 ```
 
+After installing `cue-office`, you can register the bundled `cueoffice` CLI on your Windows `PATH` for scripting and AI coding agents (see [Cue Office CLI Docs](https://cueoffice.ai/docs/cli)):
+
+```powershell
+# Run `install-cli` from the Cue Office installation directory, then verify:
+cueoffice guide docs --json
+```
+
 ## Security & Verification
 
 - Official security & code-signing documentation: [https://heycue.io/security](https://heycue.io/security)
@@ -28,6 +35,7 @@ scoop install sophon/cue-office
 ## Open Benchmarks, Live Tools & Documentation
 
 - **Open Engineering Portal:** [sophon-llc.github.io](https://sophon-llc.github.io/) ([Sophon LLC](https://sophoninc.com/))
+- **Cue Office Agent & Developer Docs (CLI / MCP / Skills):** [cueoffice.ai/docs](https://cueoffice.ai/docs) · [MIT Agent Skills Hub (`Sophon-LLC/agent-plugins`)](https://github.com/Sophon-LLC/agent-plugins)
 - **Zero-Upload PDF Redaction Checker:** [Interactive Web Tool (15 locales)](https://cueoffice.ai/tools/pdf-redaction-checker) · [Read the Docs](https://office-pdf-local-fidelity-benchmark.readthedocs.io/en/latest/)
 - **16 Voice-Agent Benchmarks Explorer:** [Interactive Explorer](https://sophon-llc.github.io/voice-agent-benchmark-landscape/) · [Read the Docs](https://voice-agent-benchmark-landscape.readthedocs.io/en/latest/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25570051)
 - **Sophon MCP Server & SARIF CLI (MIT):** [Sophon-LLC/sophon-mcp](https://github.com/Sophon-LLC/sophon-mcp) · [Read the Docs](https://sophon-mcp.readthedocs.io/en/latest/) · [Glama Official](https://glama.ai/mcp/servers/Sophon-LLC/sophon-mcp) (offline PDF redaction auditing via stdio, Streamable HTTP, Python stdlib CLI & stateless Cloudflare Workers Remote MCP)
