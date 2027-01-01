@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>cue-office</id>
+    <version>0.7.1</version>
+    <packageSourceUrl>https://github.com/Sophon-LLC/scoop-bucket/tree/main/chocolatey/cue-office</packageSourceUrl>
+    <owners>sophonllc</owners>
+    <title>Cue Office</title>
+    <authors>Sophon LLC</authors>
+    <projectUrl>https://cueoffice.ai/</projectUrl>
+    <iconUrl>https://cueoffice.ai/apple-touch-icon.png</iconUrl>
+    <copyright>Copyright (c) 2026 Sophon LLC</copyright>
+    <licenseUrl>https://cueoffice.ai/terms</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <docsUrl>https://cueoffice.ai/support</docsUrl>
+    <bugTrackerUrl>https://cueoffice.ai/support</bugTrackerUrl>
+    <tags>office docs sheets slides pdf editor ocr productivity docx xlsx pptx freemium</tags>
+    <summary>Local-first desktop Docs, Sheets, Slides, and PDF office suite by Sophon LLC (64-bit).</summary>
+    <description>Cue Office is an independent, local-first desktop Office and PDF suite for Windows (64-bit) built by Sophon LLC.
+
+### Key Features
+- **All-in-One Workspace**: Open and work with Docs (`.docx`), Sheets (`.xlsx`), Slides (`.pptx`), Photo tools, and PDF viewing/annotation in one native desktop app.
+- **23 Desktop Languages**: Full localized interface across 23 languages.
+- **Optional Cue AI Sidebar**: Assisted drafting, rewriting, summarizing, translation, and spreadsheet formula help when you choose to use it.
+- **Local-First Privacy**: Your documents remain stored locally on your Windows PC by default.
+
+### Licensing
+Cue Office is free to download and view supported `.docx`, `.xlsx`, `.pptx`, and `.pdf` files. Editing, saving, exporting, AI features, and advanced PDF utilities (merging, conversion, compression, and OCR) require a paid plan as detailed at https://cueoffice.ai/terms.</description>
+    <releaseNotes>https://cueoffice.ai/download</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
