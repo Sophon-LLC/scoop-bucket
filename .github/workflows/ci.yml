@@ -14,17 +14,27 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Validate JSON schema fields and SHA-256 checksum format
+      - name: Validate JSON schema fields, SHA-256 format, and brand hygiene
         run: |
           python3 - <<'PY'
-          import glob, json, re
+          import glob, json, pathlib, re
+
+          BANNED_RE = re.compile(r"\b(manus|ripplecue|44pixels|apiskb)\b", re.I)
+
           for path in sorted(glob.glob("bucket/*.json")):
-              with open(path, encoding="utf-8") as f:
-                  data = json.load(f)
+              raw = pathlib.Path(path).read_text(encoding="utf-8")
+              assert not BANNED_RE.search(raw), f"{path}: contains disallowed third-party brand reference"
+              data = json.load(open(path, encoding="utf-8"))
               for key in ("version", "description", "homepage", "license", "architecture"):
                   assert key in data, f"{path}: missing {key}"
               arch = data["architecture"]["64bit"]
               assert arch["url"].startswith("https://"), f"{path}: non-HTTPS url"
+              assert "Bootstrap" not in arch["url"], f"{path}: must use standalone offline installer, not Bootstrap"
               assert re.fullmatch(r"[0-9a-f]{64}", arch["hash"]), f"{path}: invalid sha256"
               print(f"OK: {path} v{data['version']}")
+
+          for doc in ["README.md"] + sorted(glob.glob("chocolatey/**/*.nuspec", recursive=True)):
+              raw = pathlib.Path(doc).read_text(encoding="utf-8")
+              assert not BANNED_RE.search(raw), f"{doc}: contains disallowed third-party brand reference"
+              print(f"OK hygiene: {doc}")
           PY
